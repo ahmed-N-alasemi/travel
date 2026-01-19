@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>حجز جزيرة سقطرى</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&family=Cairo:wght@400;700&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+  <nav class="navbar"> 
+    <div class="container"> 
+      <a class="brand" href="index.html">معالم العالم</a>
+      <ul>
+        <li><a href="index.html" class="">الرئيسية</a></li>
+        <li><a href="asia.html" class="">آسيا</a></li>
+        <li><a href="europe.html" class="">أوروبا</a></li>
+        <li><a href="africa.html" class="">أفريقيا</a></li>
+        <li><a href="booking.html" class="active">حجز</a></li>
+        <li><a href="about.html" class="">من نحن</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>حجز جزيرة سقطرى</h1>
+    <p>املأ النموذج التالي لإرسال طلب حجز لزيارة جزيرة سقطرى</p>
+  </header>
+
+  <div class="form-container">
+    <form class="form-card" action="#" method="post">
+      <div class="form-grid">
+        <div class="full">
+          <label class="label" for="place">المعلم</label>
+          <input class="input" id="place" name="place" type="text" value="جزيرة سقطرى - اليمن" readonly>
+          <!-- <div class="help">هذا النموذج مخصص لسقطرى، ويمكننا لاحقًا إضافة حجز لبقية المعالم.</div> -->
+        </div>
+
+        <div>
+          <label class="label" for="fullname">الاسم الكامل</label>
+          <input class="input" id="fullname" name="fullname" type="text" placeholder="احمد العاصمي" required>
+        </div>
+
+        <div>
+          <label class="label" for="email">البريد الإلكتروني</label>
+          <input class="input" id="email" name="email" type="email" placeholder="example@mail.com" required>
+        </div>
+
+        <div>
+          <label class="label" for="phone">رقم الهاتف</label>
+          <!-- <input class="input" id="phone" name="phone" type="tel" placeholder="+967" pattern="^[0-9 +()\-]{7,}$" required> -->
+          <!-- <div class="help">يسمح بالأرقام والرموز: + ( ) -، مع 7 أرقام على الأقل.</div> -->
+        </div>
+
+        <div>
+          <label class="label" for="people">عدد الأشخاص</label>
+          <input class="input" id="people" name="people" type="number" min="1" max="20" value="1" required>
+        </div>
+
+        <div>
+          <label class="label" for="date">تاريخ الزيارة</label>
+          <input class="input" id="date" name="date" type="date" required>
+        </div>
+
+        <!-- <div class="full">
+          <label class="label" for="package">نوع الزيارة</label>
+          <select class="select" id="package" name="package" required>
+            <option value="" disabled selected>اختر الحزمة</option>
+            <option value="basic">أساسية (يوم واحد)</option>
+            <option value="standard">قياسية (يومان مع جولة)</option>
+            <option value="premium">مميزة (3 أيام + مرشد سياحي)</option>
+          </select>
+        </div> -->
+
+        <div class="full">
+          <label class="label" for="notes">ملاحظات</label>
+          <textarea class="textarea" id="notes" name="notes" rows="4" placeholder="اكتب أي تفاصيل إضافية أو تفضيلات..."></textarea>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn-primary" type="submit">إرسال طلب الحجز</button>
+        <a class="btn" href="index.html">العودة للرئيسية</a>
+      </div>
+      
+    </form>
+  </div>
+
+  <footer>&copy; 2026 جميع الحقوق محفوظة</footer>
+</body>
+</html>
